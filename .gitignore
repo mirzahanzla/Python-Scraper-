@@ -38,8 +38,7 @@ dist/
 .env.development
 
 # Data files (prevent pushing large datasets)
-walmart-data.csv
-walmart-data.json
+
 
 # Node/JS (if playwright installed via npm inside project)
 node_modules/
